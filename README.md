@@ -4,7 +4,7 @@
 <br><br>
 
 
-## [Link](https://professionalnotes.goldzhang.com/public/Professional)
+## [Link](https://professionalnotes.goldzhang.com/wrapper/)
 
 
 Please send me message if you see issues with the notes.
