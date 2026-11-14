@@ -6,8 +6,9 @@
 
 ## [Link](https://professionalnotes.goldzhang.com/wrapper/)
 
+<br><br>
 
-Please send me message if you see issues with the notes.
+## [Tools](https://loopforge.goldzhang.com/)
 
 <br><br>
 
