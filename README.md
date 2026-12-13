@@ -4,11 +4,19 @@
 <br><br>
 
 
-## [Link](https://professionalnotes.goldzhang.com/wrapper/)
+## [Notes](https://professionalnotes.goldzhang.com/wrapper/)
 
 <br><br>
 
 ## [Tools](https://loopforge.goldzhang.com/)
+
+<br><br>
+
+## Third Party Resources
+
+[analog-canvas tokenzhang](https://analog-canvas.tokenzhang.com/)
+
+[rf-fieldwork](https://rf-fieldwork.com/)
 
 <br><br>
 
