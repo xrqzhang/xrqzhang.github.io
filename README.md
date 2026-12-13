@@ -18,6 +18,8 @@
 
 [rf-fieldwork](https://rf-fieldwork.com/)
 
+[OpenIC](https://openic.tech/)
+
 <br><br>
 
 ## Why this note exists
